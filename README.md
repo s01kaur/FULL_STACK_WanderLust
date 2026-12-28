@@ -1,0 +1,1 @@
+WanderLust is a Node.js and Express web application for discovering, creating, editing, and reviewing travel accommodation listings. It follows an MVC-style structure and uses server-rendered EJS templates, MongoDB for persistence, Passport for local authentication, Cloudinary for listing-image storage, and Mapbox for geocoding and map display.
