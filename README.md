@@ -112,12 +112,12 @@ The application listens on port 8080. Open:http://localhost:8080/listings
 
 Environment variables
 Create a .env file similar to the following
-ATLASDB_URL=mongodb+srv://<username>:<password>@<cluster>/<database>
-SECRET=replace_with_a_long_random_session_secret
-CLOUD_NAME=your_cloudinary_cloud_name
-CLOUD_API_KEY=your_cloudinary_api_key
-CLOUD_API_SECRET=your_cloudinary_api_secret
-MAP_TOKEN=your_mapbox_access_token
+- ATLASDB_URL=mongodb+srv://<username>:<password>@<cluster>/<database>
+- SECRET=replace_with_a_long_random_session_secret
+- CLOUD_NAME=your_cloudinary_cloud_name
+- CLOUD_API_KEY=your_cloudinary_api_key
+- CLOUD_API_SECRET=your_cloudinary_api_secret
+- MAP_TOKEN=your_mapbox_access_token
 
 Running the application
 From Project root
