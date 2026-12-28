@@ -90,7 +90,7 @@ The map page also needs the Mapbox GL JS library, a browser-available mapToken, 
 
 Prerequisites
 Install or obtain the following before starting:
-- Node.js (the supplied package.json declares Node.js 24.18.0 under engines).
+- Node.js 
 - npm.
 - A MongoDB database. The application reads its connection string from ATLASDB_URL; a MongoDB Atlas database is suitable.
 - A Cloudinary account for listing image uploads.
